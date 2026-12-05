@@ -50,7 +50,7 @@ Validate a European VAT number against the VIES database. Returns company name, 
 
 | Parameter | In | Type | Required | Description |
 |---|---|---|---|---|
-| `query` | query | string | ✅ | The VAT number to validate (e.g. FR40303265045). |
+| `query` | query | string | ✅ | European VAT number to validate, country prefix included, without spaces. |
 
 ### Python example
 
